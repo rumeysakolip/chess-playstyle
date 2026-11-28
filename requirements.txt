@@ -1,0 +1,10 @@
+# Test edilen ortam: Python 3.11, pandas 3.0, numpy 2.5, matplotlib 3.11
+pandas>=3.0
+numpy>=1.26
+matplotlib>=3.8
+requests>=2.31
+jupyter
+
+# Sonraki aşamalar (model ve değerlendirme)
+scikit-learn>=1.5
+seaborn>=0.13
