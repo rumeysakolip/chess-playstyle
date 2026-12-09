@@ -1,0 +1,31 @@
+{
+  "ad": "rf",
+  "gorev": "regresyon",
+  "seviye": "pencere",
+  "sure_sn": 131.5,
+  "MAE": 179.8178008067048,
+  "RMSE": 227.1133634996108,
+  "R2": 0.6023382896920835,
+  "en_iyi_parametreler": [
+    {
+      "max_depth": "None",
+      "min_samples_leaf": 1
+    },
+    {
+      "max_depth": "None",
+      "min_samples_leaf": 5
+    },
+    {
+      "max_depth": "None",
+      "min_samples_leaf": 1
+    },
+    {
+      "max_depth": "None",
+      "min_samples_leaf": 1
+    },
+    {
+      "max_depth": "None",
+      "min_samples_leaf": 5
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "ad": "sinir",
+  "gorev": "dortlu",
+  "seviye": "pencere",
+  "sure_sn": 12.4,
+  "dogruluk": 0.5505494505494506,
+  "macro_F1": 0.534783181490958,
+  "karisiklik": [
+    [
+      105,
+      136,
+      8,
+      1
+    ],
+    [
+      76,
+      287,
+      107,
+      36
+    ],
+    [
+      7,
+      120,
+      217,
+      170
+    ],
+    [
+      3,
+      28,
+      126,
+      393
+    ]
+  ],
+  "en_iyi_parametreler": [
+    {
+      "alpha": 0.1,
+      "hidden_layer_sizes": "(64, 32)"
+    },
+    {
+      "alpha": 0.1,
+      "hidden_layer_sizes": "(64, 32)"
+    },
+    {
+      "alpha": 0.01,
+      "hidden_layer_sizes": "(64, 32)"
+    },
+    {
+      "alpha": 0.001,
+      "hidden_layer_sizes": "(64, 32)"
+    },
+    {
+      "alpha": 0.001,
+      "hidden_layer_sizes": "(64, 32)"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "ad": "lasso",
+  "gorev": "regresyon",
+  "seviye": "pencere",
+  "sure_sn": 2.5,
+  "MAE": 179.16912461037992,
+  "RMSE": 223.31114512588195,
+  "R2": 0.6155417409756903,
+  "en_iyi_parametreler": [
+    {
+      "alpha": 0.01
+    },
+    {
+      "alpha": 0.001
+    },
+    {
+      "alpha": 0.01
+    },
+    {
+      "alpha": 0.001
+    },
+    {
+      "alpha": 1
+    }
+  ]
+}

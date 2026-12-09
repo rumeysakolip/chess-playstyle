@@ -1,0 +1,31 @@
+{
+  "ad": "sinir",
+  "gorev": "regresyon",
+  "seviye": "pencere",
+  "sure_sn": 140.2,
+  "MAE": 193.13667165153822,
+  "RMSE": 244.1459848147841,
+  "R2": 0.540455502362678,
+  "en_iyi_parametreler": [
+    {
+      "alpha": 0.1,
+      "hidden_layer_sizes": "(64, 32)"
+    },
+    {
+      "alpha": 0.01,
+      "hidden_layer_sizes": "(64, 32)"
+    },
+    {
+      "alpha": 0.001,
+      "hidden_layer_sizes": "(64, 32)"
+    },
+    {
+      "alpha": 0.1,
+      "hidden_layer_sizes": "(64, 32)"
+    },
+    {
+      "alpha": 0.01,
+      "hidden_layer_sizes": "(64, 32)"
+    }
+  ]
+}

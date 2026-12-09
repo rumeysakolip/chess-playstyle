@@ -1,0 +1,56 @@
+{
+  "ad": "knn",
+  "gorev": "dortlu",
+  "seviye": "pencere",
+  "sure_sn": 1.7,
+  "dogruluk": 0.4747252747252747,
+  "macro_F1": 0.4269218735968745,
+  "karisiklik": [
+    [
+      40,
+      173,
+      25,
+      12
+    ],
+    [
+      33,
+      247,
+      137,
+      89
+    ],
+    [
+      2,
+      90,
+      190,
+      232
+    ],
+    [
+      0,
+      39,
+      124,
+      387
+    ]
+  ],
+  "en_iyi_parametreler": [
+    {
+      "n_neighbors": 15,
+      "weights": "uniform"
+    },
+    {
+      "n_neighbors": 15,
+      "weights": "distance"
+    },
+    {
+      "n_neighbors": 5,
+      "weights": "uniform"
+    },
+    {
+      "n_neighbors": 31,
+      "weights": "distance"
+    },
+    {
+      "n_neighbors": 5,
+      "weights": "distance"
+    }
+  ]
+}

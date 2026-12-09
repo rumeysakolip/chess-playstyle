@@ -1,0 +1,9 @@
+{
+  "ad": "baseline",
+  "gorev": "regresyon",
+  "seviye": "pencere",
+  "sure_sn": 0.1,
+  "MAE": 306.69129064273636,
+  "RMSE": 361.0989638313528,
+  "R2": -0.005265740905934235
+}

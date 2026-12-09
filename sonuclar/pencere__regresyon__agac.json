@@ -1,0 +1,31 @@
+{
+  "ad": "agac",
+  "gorev": "regresyon",
+  "seviye": "pencere",
+  "sure_sn": 3.0,
+  "MAE": 210.9208592495469,
+  "RMSE": 269.38645820507236,
+  "R2": 0.4405259873737375,
+  "en_iyi_parametreler": [
+    {
+      "max_depth": 6,
+      "min_samples_leaf": 20
+    },
+    {
+      "max_depth": 8,
+      "min_samples_leaf": 20
+    },
+    {
+      "max_depth": 6,
+      "min_samples_leaf": 5
+    },
+    {
+      "max_depth": "None",
+      "min_samples_leaf": 20
+    },
+    {
+      "max_depth": 8,
+      "min_samples_leaf": 20
+    }
+  ]
+}

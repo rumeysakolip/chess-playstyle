@@ -1,0 +1,31 @@
+{
+  "ad": "knn",
+  "gorev": "regresyon",
+  "seviye": "pencere",
+  "sure_sn": 2.9,
+  "MAE": 215.72285404239824,
+  "RMSE": 267.3589846950703,
+  "R2": 0.4489157940233318,
+  "en_iyi_parametreler": [
+    {
+      "n_neighbors": 5,
+      "weights": "distance"
+    },
+    {
+      "n_neighbors": 15,
+      "weights": "distance"
+    },
+    {
+      "n_neighbors": 15,
+      "weights": "distance"
+    },
+    {
+      "n_neighbors": 15,
+      "weights": "distance"
+    },
+    {
+      "n_neighbors": 15,
+      "weights": "distance"
+    }
+  ]
+}

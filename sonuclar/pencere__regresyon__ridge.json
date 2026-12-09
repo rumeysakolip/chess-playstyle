@@ -1,0 +1,26 @@
+{
+  "ad": "ridge",
+  "gorev": "regresyon",
+  "seviye": "pencere",
+  "sure_sn": 0.6,
+  "MAE": 179.0097376414515,
+  "RMSE": 223.23053019532335,
+  "R2": 0.6158192683835904,
+  "en_iyi_parametreler": [
+    {
+      "alpha": 0.001
+    },
+    {
+      "alpha": 0.001
+    },
+    {
+      "alpha": 0.1
+    },
+    {
+      "alpha": 0.001
+    },
+    {
+      "alpha": 10
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "ad": "rf",
+  "gorev": "dortlu",
+  "seviye": "pencere",
+  "sure_sn": 51.5,
+  "dogruluk": 0.5203296703296704,
+  "macro_F1": 0.4869282089453414,
+  "karisiklik": [
+    [
+      62,
+      175,
+      11,
+      2
+    ],
+    [
+      50,
+      305,
+      116,
+      35
+    ],
+    [
+      3,
+      131,
+      211,
+      169
+    ],
+    [
+      0,
+      52,
+      129,
+      369
+    ]
+  ],
+  "en_iyi_parametreler": [
+    {
+      "max_depth": 10,
+      "min_samples_leaf": 1
+    },
+    {
+      "max_depth": 10,
+      "min_samples_leaf": 1
+    },
+    {
+      "max_depth": "None",
+      "min_samples_leaf": 5
+    },
+    {
+      "max_depth": "None",
+      "min_samples_leaf": 1
+    },
+    {
+      "max_depth": "None",
+      "min_samples_leaf": 1
+    }
+  ]
+}
