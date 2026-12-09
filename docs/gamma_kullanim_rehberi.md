@@ -5,7 +5,7 @@
 ## Hazırlık
 Elinde iki dosya var:
 - `sunum_icerigi_gamma.md`: slayt slayt hazır içerik (her `---` yeni bir slayt)
-- `TESLIM_satranc_oyun_stili.ipynb`: grafikler için (Gamma'ya yükleme, sadece grafik ekran görüntüsü almak için aç)
+- `EK_seviye_tahmini_tum_calisma.ipynb`: grafikler için (Gamma'ya yükleme, sadece grafik ekran görüntüsü almak için aç)
 
 ## Adımlar
 1. gamma.app'e gir, Google ile giriş yap
