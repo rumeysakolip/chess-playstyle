@@ -1,10 +1,12 @@
 # chess-playstyle
 
-Lichess satranç oyunlarından oyuncunun **oyun stilini** çıkarıp, bu stilden oyuncunun **seviyesini (Elo)** tahmin etmeye çalıştığımız Veri Madenciliği dersi projesi.
+Lichess satranç oyunlarından oyuncuların **oyun tarzını** çıkarıp benzer tarzdaki oyuncuları otomatik gruplamaya çalıştığımız Veri Madenciliği dersi projesi.
 
-**Soru:** Bir oyuncunun oyun stili (hamleleri, şah çekme sıklığı, hamle süreleri...) seviyesini ele veriyor mu?
+**Soru (ders konusu):** Satranç oyuncularının hamlelerinden ve oyun istatistiklerinden yararlanarak benzer oyun tarzlarına sahip oyuncuları otomatik olarak gruplandırabilir miyiz?
 
-**Kısa cevap:** Evet. Modelin hiç görmediği oyuncular için "Elo ≥ 1600 mü?" sorusunda **~%86 doğruluk (ROC-AUC 0.93)**, Elo değerinde ortalama **~170 puan** hata. Tek oyundan tahmin zayıf, **20 oyunu birleştirmek** işi çözüyor.
+**Yaklaşım:** (1) Kümeleme ile tarz grupları arandı (bizim 461 oyuncu + arkadaşımın 200 oyuncusu). (2) Tarzın seviye (Elo) hakkında ne kadar bilgi taşıdığı, 13 denetimli modelle ölçüldü.
+
+**Kısa cevap:** Oyuncular net ayrılmış tarz gruplarına bölünmüyor (silhouette ≤ 0,17; iki bağımsız çalışma aynı sonuca vardı). Ama oyun özetleri seviye bilgisi taşıyor: görülmemiş oyuncular için "Elo ≥ 1600 mü?" sorusunda **~%86 doğruluk (ROC-AUC 0.93)**, Elo değerinde ortalama **~170 puan** hata. Tek oyundan tahmin zayıf, **20 oyunu birleştirmek** işi çözüyor.
 
 > **Teslim dosyası:** `notebooks/TESLIM_satranc_oyun_stili.ipynb` (tüm çalışma tek yerde anlatılıyor).
 
@@ -119,7 +121,8 @@ chess-playstyle/
 
 - Modeller baseline'ı açıkça geçiyor; **SVM** regresyon ve ikili görevde, **lojistik regresyon** 4 sınıfta en iyi. Farklar küçük.
 - 4 sınıfta hataların yaklaşık %90'ı komşu Elo grubuna gidiyor.
-- Kümeleme (arkadaşım): silhouette düşük, kümeler Elo ile örtüşmüyor. Stil farkları seviyeden bağımsız eksenlerde.
+- Kümeleme (bizim, 461 oyuncu): K-Means k=2 silhouette 0,165; küme Elo ortalamaları 1815/1468, ARI≈0,10. Süre-kullanımı özellikleri Elo ile örtüşmüyor.
+- Kümeleme (arkadaşım, 200 oyuncu): silhouette 0,16–0,17 (DBSCAN 0,29), kümeler Elo ile örtüşmüyor.
 
 ## Sınırlılıklar
 
